@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kriz Masası</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>KRİZ MASASI</h1>
+<p>Kurumsal Kriz Yönetim ve Takip Sistemi</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Genel Durum</h2>
+<div class="stats">
+<div class="stat">Toplam Kriz<strong id="total">0</strong></div>
+<div class="stat">Açık Kriz<strong id="open">0</strong></div>
+<div class="stat">Çözülen Kriz<strong id="done">0</strong></div>
+</div>
+</div>
+
+<div class="card">
+<h2>Yeni Kriz Kaydı Oluştur</h2>
+
+<form id="crisisForm">
+<label>Kurum / Marka Adı</label>
+<input id="institution" placeholder="Kurumun adını yazın" required>
+
+<label>Kriz Başlığı</label>
+<input id="title" placeholder="Kriz başlığını yazın" required>
+
+<label>Kriz Türü</label>
+<select id="type" required>
+<option value="">Kriz türünü seçin</option>
+<option>Müşteri şikâyeti</option>
+<option>Sosyal medya krizi</option>
+<option>Ürün veya hizmet sorunu</option>
+<option>Marka itibarı</option>
+<option>Yanlış bilgi</option>
+<option>Diğer</option>
+</select>
+
+<label>Kriz Önemi</label>
+<select id="severity" required>
+<option value="">Önem derecesini seçin</option>
+<option>Düşük</option>
+<option>Orta</option>
+<option>Yüksek</option>
+</select>
+
+<label>Kriz Açıklaması</label>
+<textarea id="description" placeholder="Kriz hakkında bilgi yazın" required></textarea>
+
+<button type="submit">Kriz Kaydı Oluştur</button>
+</form>
+</div>
+
+<div class="card">
+<h2>Kriz Kayıtları</h2>
+<input id="search" placeholder="Kurum veya kriz başlığı ara...">
+<div id="records"></div>
+</div>
+
+<div class="card">
+<h2>Kriz Raporu</h2>
+<div id="report"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
